@@ -79,7 +79,7 @@ const Login = ({ switchToSignup, blur }) => {
         <form
           onSubmit={handleSubmit}
           className='w-full h-full  sm:rounded-tr-[120px] bg-[#F7FAF9] 
-                     flex items-center  justify-center flex-col   gap-7
+                     flex items-center  justify-center flex-col   gap-5
                       
                       max-sm:rounded-bl-[150px]
                      '
