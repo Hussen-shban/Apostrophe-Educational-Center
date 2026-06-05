@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+
+@import "tailwindcss";
+
+body {
+  font-family: "Dosis";
+  color: #ffffff;
+}
+
+.gradient {
+  background: linear-gradient(135deg, #376A4C, #4A8F71);
+
+}
+
+.blurr {
+  animation: blurclick 1s forwards;
+
+}
+
+@keyframes blurclick {
+  0% {
+    backdrop-filter: blur(0px);
+    z-index: 10;
+
+  }
+
+  50% {
+    backdrop-filter: blur(20px);
+    z-index: 10;
+
+  }
+
+  100% {
+    backdrop-filter: blur(0px);
+    z-index: -10;
+  }
+}
